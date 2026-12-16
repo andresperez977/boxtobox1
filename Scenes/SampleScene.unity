@@ -617,6 +617,7 @@ GameObject:
   - component: {fileID: 728664214}
   - component: {fileID: 728664213}
   - component: {fileID: 728664215}
+  - component: {fileID: 728664216}
   m_Layer: 0
   m_Name: player
   m_TagString: Untagged
@@ -794,6 +795,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &728664216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 728664210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a17c02f83ff2c5a4abb56de77dddd75a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Playercontroller
 --- !u!1 &775727252
 GameObject:
   m_ObjectHideFlags: 0
