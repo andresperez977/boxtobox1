@@ -6,13 +6,15 @@ public class Playercontroller : MonoBehaviour
    private bool tocandoelsuelo = false;
     private float verticalSpeed = 0;
 
-    private float horizontalSpeed = 0;
+    private float horizontalSpeed = 10;
 
     private Animator  animator;
 
     private Rigidbody2D rb;
 
      private PlayerAction playerActions;
+    [SerializeField]
+    private float jumpSpeed = 6;
 
     private void Awake()
     {
@@ -40,7 +42,13 @@ public class Playercontroller : MonoBehaviour
 
         if (jumpPressed)
         {
-            rb.linearVelocityY = 5;
+            rb.linearVelocityY = jumpSpeed;
+           
         }
+        Vector2 movement =
+        playerActions.Player.Move.ReadValue<Vector2>();
+        float inputX = movement.x;
+        rb.linearVelocity =  new Vector2 (inputX * horizontalSpeed,rb.linearVelocity.y);
+        Debug.Log("movement = " + movement);
     }
 }
